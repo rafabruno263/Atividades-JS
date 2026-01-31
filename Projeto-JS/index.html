@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>To-Do List</h1>
+      <p>Adicione, edite, conclua e remova tarefas (com Local Storage).</p>
+    </header>
+
+    <section class="card">
+      <form id="formTarefa" class="form" autocomplete="off">
+        <input
+          id="inputTitulo"
+          type="text"
+          placeholder="Digite o título da tarefa"
+          aria-label="Título da tarefa"
+        />
+        <button type="submit" id="btnAdicionar">Adicionar</button>
+      </form>
+
+      <div id="msg" class="msg" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <div class="filters">
+          <button type="button" class="filter active" data-filter="all">Todas</button>
+          <button type="button" class="filter" data-filter="pending">Pendentes</button>
+          <button type="button" class="filter" data-filter="done">Concluídas</button>
+        </div>
+
+        <button type="button" id="btnLimparConcluidas" class="danger">
+          Limpar concluídas
+        </button>
+      </div>
+
+      <ul id="listaTarefas" class="list" aria-label="Lista de tarefas"></ul>
+      <div id="contador" class="counter"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

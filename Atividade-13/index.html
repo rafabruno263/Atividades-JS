@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Usuários</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 20px; }
+    h1 { margin-bottom: 16px; }
+
+    form { display: grid; gap: 14px; }
+    label { font-weight: 600; display: block; margin-bottom: 6px; }
+    input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; }
+
+    .error {
+      color: #b00020;
+      font-size: 0.9rem;
+      margin-top: 6px;
+      min-height: 1.1em;
+    }
+
+    .success {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 8px;
+      background: #e8f5e9;
+      border: 1px solid #c8e6c9;
+      color: #1b5e20;
+      display: none;
+    }
+
+    button {
+      padding: 10px 14px;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #1f6feb;
+      color: white;
+      font-weight: 600;
+    }
+
+    .row { display: grid; gap: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Sistema de Cadastro</h1>
+
+  <form id="formCadastro" novalidate>
+    <div class="row">
+      <label for="nome">Nome</label>
+      <input id="nome" type="text" placeholder="Seu nome completo" />
+      <div class="error" data-error-for="nome"></div>
+    </div>
+
+    <div class="row">
+      <label for="usuario">Usuário</label>
+      <input id="usuario" type="text" placeholder="Seu nome de usuário" />
+      <div class="error" data-error-for="usuario"></div>
+    </div>
+
+    <div class="row">
+      <label for="senha">Senha</label>
+      <input id="senha" type="password" placeholder="Crie uma senha" />
+      <div class="error" data-error-for="senha"></div>
+    </div>
+
+    <div class="row">
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="seuemail@exemplo.com" />
+      <div class="error" data-error-for="email"></div>
+    </div>
+
+    <div class="row">
+      <label for="idade">Idade</label>
+      <input id="idade" type="number" min="0" placeholder="Ex: 18" />
+      <div class="error" data-error-for="idade"></div>
+    </div>
+
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <div id="msgSucesso" class="success">Cadastro realizado com sucesso!</div>
+
+  <script src="Atividade13.js"></script>
+</body>
+</html>

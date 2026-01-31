@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerenciador de Notas</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 720px; margin: 0 auto; }
+    h1 { margin-bottom: 12px; }
+    .row { display: flex; gap: 10px; margin-bottom: 16px; }
+    input { flex: 1; padding: 10px; }
+    button { padding: 10px 14px; cursor: pointer; }
+    ul { list-style: none; padding: 0; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 10px; border: 1px solid #ddd; border-radius: 6px; margin-bottom: 8px; }
+    .note-title { word-break: break-word; padding-right: 10px; }
+    .danger { background: #d9534f; color: #fff; border: 0; border-radius: 6px; }
+    .danger:hover { filter: brightness(0.95); }
+    .msg { margin: 8px 0 14px; color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>Gerenciador de Notas (Local Storage)</h1>
+
+  <div class="row">
+    <input id="tituloNota" type="text" placeholder="Digite o título da nota" />
+    <button id="btnAdicionar" type="button">Adicionar Nota</button>
+  </div>
+
+  <div id="mensagem" class="msg" aria-live="polite"></div>
+
+  <h2>Notas</h2>
+  <ul id="listaNotas"></ul>
+
+  <script src="Atividade12.js"></script>
+</body>
+</html>

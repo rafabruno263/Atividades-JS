@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consumo de API II - Usuários</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 820px; margin: 0 auto; padding: 20px; }
+    button { padding: 10px 14px; border: 0; border-radius: 8px; cursor: pointer; background: #1f6feb; color: #fff; font-weight: 600; }
+    button:disabled { opacity: 0.7; cursor: not-allowed; }
+    #erro { color: #b00020; margin: 12px 0; min-height: 1.2em; }
+    #status { margin: 12px 0; color: #333; min-height: 1.2em; }
+    ul { padding-left: 18px; }
+    li { margin: 8px 0; }
+    .email { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Lista de Usuários</h1>
+
+  <button id="btnCarregar" type="button">Carregar Usuários</button>
+
+  <div id="status"></div>
+  <div id="erro"></div>
+
+  <ul id="listaUsuarios"></ul>
+
+  <script src="Atividade15.js"></script>
+</body>
+</html>

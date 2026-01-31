@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atividade A11 - Formulário com DOM</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 720px;
+            margin: 24px auto;
+            padding: 0 16px;
+        }
+
+        form {
+            display: grid;
+            gap: 12px;
+            padding: 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        label {
+            display: grid;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        input {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px 12px;
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .primary {
+            background: #e53935;
+            color: #fff;
+        }
+
+        .secondary {
+            background: #444;
+            color: #fff;
+        }
+
+        ul {
+            margin-top: 16px;
+            padding-left: 18px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .hint {
+            color: #555;
+            font-size: 0.95rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Cadastro (DOM + Eventos)</h1>
+    <form id="formCadastro">
+        <label>
+            Nome de usuário
+            <input id="usuario" type="text" placeholder="Ex: joao123" />
+        </label>
+
+        <label>
+            Senha
+            <input id="senha" type="password" placeholder="Digite sua senha" />
+        </label>
+
+        <label>
+            Telefone
+            <input id="telefone" type="tel" placeholder="Ex: (11) 99999-9999" />
+        </label>
+
+        <label>
+            Data de nascimento
+            <input id="nascimento" type="date" />
+        </label>
+
+        <label>
+            E-mail
+            <input id="email" type="email" placeholder="exemplo@email.com" />
+        </label>
+
+        <div class="actions">
+            <button class="primary" type="submit">Enviar</button>
+            <button class="secondary" id="btnLimpar" type="button">Limpar lista</button>
+        </div>
+
+        <p class="hint">
+            Obs: Os dados válidos serão adicionados dinamicamente na lista abaixo (sem recarregar a página).
+            Erros aparecem no console.
+        </p>
+    </form>
+
+    <h2>Registros adicionados</h2>
+    <ul id="listaRegistros"></ul>
+
+    <script src="Atividade11.js"></script>
+</body>
+</html>

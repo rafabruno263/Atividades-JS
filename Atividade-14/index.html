@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consumo de API - Usuários</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 820px; margin: 0 auto; padding: 20px; }
+    h1 { margin-bottom: 10px; }
+    button { padding: 10px 14px; border: 0; border-radius: 8px; cursor: pointer; background: #1f6feb; color: #fff; font-weight: 600; }
+    button:disabled { opacity: 0.7; cursor: not-allowed; }
+    #status { margin: 12px 0; min-height: 1.2em; }
+    .error { color: #b00020; }
+    .info { color: #333; }
+    .grid { display: grid; gap: 10px; margin-top: 10px; }
+    .card { border: 1px solid #ddd; border-radius: 10px; padding: 12px; }
+    .card h3 { margin: 0 0 6px; }
+    .muted { color: #555; margin: 0; }
+  </style>
+</head>
+<body>
+  <h1>Buscar usuários (API pública)</h1>
+
+  <button id="btnBuscar" type="button">Buscar</button>
+
+  <div id="status" class="info"></div>
+
+  <div id="resultados" class="grid"></div>
+
+  <script src="Atividade14.js"></script>
+</body>
+</html>
